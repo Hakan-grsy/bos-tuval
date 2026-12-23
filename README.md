@@ -3,7 +3,7 @@
 Boş başlayan, sen istedikçe dolan bir sayfa. Ne istediğini yazarsın, kutusu önizleme olarak gelir, "Saklayayım mı?" diye sorar. YZM301 bonus ödevi, 2. kısım.
 
 - **Canlı:** https://hakan-grsy.github.io/bos-tuval/
-- **Demo videosu:** _(eklenecek)_
+- **Demo videosu:** https://youtu.be/I6WdTrkx8mQ
 
 | Boş | Dolu |
 |---|---|
