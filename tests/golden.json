@@ -1,0 +1,13 @@
+{"simdi":"2026-12-23T20:00","ornekler":[
+{"s":"Final sınavıma sarı geri sayım koy, 15 Ocak 09:00","b":{"type":"countdown","target":"2027-01-15T09:00","title":"Final sınavım"}},
+{"s":"Yılbaşına kaç gün kaldı","b":{"type":"countdown","target":"2027-01-01T00:00"}},
+{"s":"Proje teslimine 3 gün sonra saat 17 için geri sayım","b":{"type":"countdown","target":"2026-12-26T17:00"}},
+{"s":"Bugünkü yapılacaklarım: rapor yaz, spor, marketten süt al","b":{"type":"todo","title":"Bugün yapılacaklar","n":3}},
+{"s":"İstanbul hava durumu","b":{"type":"weather","city":"İstanbul"}},
+{"s":"Samsun'da hava nasıl","b":{"type":"weather","city":"Samsun"}},
+{"s":"Tokyo'da saat kaç","b":{"type":"clock","timezone":"Asia/Tokyo"}},
+{"s":"Not: kütüphane kitabını geri ver","b":{"type":"note","text":"kütüphane kitabını geri ver"}},
+{"s":"github.com/Hakan-grsy bağlantısını ekle","b":{"type":"link","url":"https://github.com/Hakan-grsy"}},
+{"s":"Çalışma saatlerim grafiği: Pzt 2, Sal 3, Çar 1","b":{"type":"chart","n":3}},
+{"s":"Mavi bir alışveriş listesi: ekmek, süt","b":{"type":"todo","color":"mavi","n":2}},
+{"s":"asdf qwer","b":{"soru":true}}]}

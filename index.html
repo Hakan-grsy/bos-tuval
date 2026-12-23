@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boş Tuval</title>
+<meta name="description" content="Boş başlar. Ne istediğini yazarsın, kutusu gelir; saklarsan senin sayfan olur.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://generativelanguage.googleapis.com https://api.open-meteo.com https://geocoding-api.open-meteo.com; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='26' height='26' rx='5' fill='none' stroke='%23256b5b' stroke-width='3' stroke-dasharray='6 4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main id="giris" hidden>
+  <form id="girisForm">
+    <h1>Boş Tuval</h1>
+    <p>Boş başlar, sen istedikçe dolar.</p>
+    <label for="kullanici">Kullanıcı adın</label>
+    <input id="kullanici" required minlength="2" maxlength="30" autocomplete="username">
+    <button class="ana">Tuvalimi aç</button>
+    <small>Şifre yok: tuvalin yalnız bu tarayıcıda durur. Bu bilgisayarı kullanan biri aynı adla açabilir.</small>
+  </form>
+</main>
+
+<div id="uygulama" hidden>
+  <header><strong id="kim"></strong><span><button type="button" id="ayarAc">Yapay zekâ</button> <button type="button" id="cikis">Çıkış</button></span></header>
+  <main id="alan"><div id="tuval" aria-label="Tuval"></div><p id="bosYazi">Tuvalin boş. İlk kutunu aşağıya yaz.</p></main>
+  <div id="rihtim">
+    <div id="mesaj" role="status"></div>
+    <div id="onay" hidden><strong>Saklayayım mı?</strong><button type="button" class="ana" id="evet">Evet, sakla</button><button type="button" id="hayir">Hayır</button></div>
+    <div id="hedef" hidden><span></span><button type="button" id="hedefSil">Vazgeç</button></div>
+    <form id="niyetForm">
+      <label class="gizli" for="niyet">Ne istiyorsun?</label>
+      <input id="niyet" maxlength="700" autocomplete="off" placeholder="Final sınavıma geri sayım, 15 Ocak 09:00">
+      <button type="button" id="ses" hidden aria-label="Sesle söyle">Söyle</button>
+      <button class="ana" id="gonder">Yap</button>
+    </form>
+  </div>
+</div>
+
+<dialog id="ayar"><form method="dialog">
+  <h2>Yapay zekâ</h2>
+  <p>Anahtar olmadan da çalışır: isteklerini yerleşik kurallar anlar. Kendi Gemini anahtarını girersen daha serbest cümleler de anlaşılır. İsteğin ve düzenlediğin kutu o zaman Google’a gider.</p>
+  <label for="anahtar">Gemini API anahtarı</label>
+  <input id="anahtar" type="password" autocomplete="off" spellcheck="false">
+  <small>Yalnız bu tarayıcıda, senin tuvalinle birlikte saklanır.</small>
+  <div class="satir"><button class="ana" value="kaydet">Kaydet</button><button value="sil">Anahtarı sil</button><button value="kapat">Kapat</button></div>
+</form></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
